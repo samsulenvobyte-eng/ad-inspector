@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <provider
+            android:name=".AdInspectorInitProvider"
+            android:authorities="${applicationId}.adinspector-init"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.AdInspectorActivity"
+            android:exported="false"
+            android:label="Ad Inspector"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.samsul.adinspector.${applicationId}"
+            android:theme="@android:style/Theme.Material.NoActionBar" />
+
+        <receiver
+            android:name=".ui.AdInspectorActionReceiver"
+            android:exported="false" />
+    </application>
+
+</manifest>
