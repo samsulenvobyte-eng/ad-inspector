@@ -13,6 +13,28 @@ Lightweight, debug-only Android library (with a release `no-op` artifact) for in
 - **Zero overhead in release builds** via `ad-inspector-no-op` (all methods are empty and stripped by R8).
 - **`compileOnly` AdMob dependency** so your app controls its own `play-services-ads` version.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/placements.png" width="260" alt="Placements Overview" />
+      <br />
+      <sub><b>Placements Overview</b><br />Session KPIs, show rate, load latency, and per-placement breakdown.</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/timeline.png" width="260" alt="Event Timeline" />
+      <br />
+      <sub><b>Event Timeline</b><br />Chronological request, load, adapter, and impression log.</sub>
+    </td>
+    <td align="center" valign="middle">
+      <img src="docs/screenshots/notification.png" width="260" alt="Live Notification" />
+      <br />
+      <sub><b>Live Notification</b><br />Real-time persistent status bar summary with one-tap UI launch.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Installation (JitPack)
 
 1. Add JitPack to your `settings.gradle.kts`:
